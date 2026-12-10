@@ -48,7 +48,7 @@ Program Operation
      - Enter the required information into the provided fields.
      - Submit the form to add the record.
      - The system validates the information before saving the record to the database.
- - Import record:
+ - Import record: ONLY 3 RECORDS WILL BE ADDED! THE REST GIVE ERROR!
      - Click the Import File button.
      - Browse for and select the text file containing the records you want to import.
      - Select the file and proceed with the import.
